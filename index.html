@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do</title>
+
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+  
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <div class="container">
+
+    <!-- Header -->
+    <div class="header">
+      <i class="fas fa-tasks task-icon"></i>
+      <h1>To Do List</h1>
+      <p class="subtitle">
+        Your Personal To Do List <i class="fas fa-star"></i>
+      </p>
+    </div>
+
+    <!-- Input -->
+    <div class="input-section">
+      <div class="input-wrapper">
+        <i class="fas fa-pencil input-icon"></i>
+        <input type="text" id="todo" placeholder="Enter your task">
+      </div>
+      <button class="add-btn" onclick="addTodo()">
+        <i class="fas fa-plus"></i>
+        <span>Add task</span>
+      </button>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">
+        <i class="fas fa-list"></i> All
+      </button>
+      <button class="filter-btn" data-filter="completed">
+        <i class="fas fa-check"></i> Completed
+      </button>
+      <button class="filter-btn" data-filter="pending">
+        <i class="fas fa-hourglass-half"></i> Pending
+      </button>
+    </div>
+
+    <!-- To-Do List -->
+    <ul id="list"></ul>
+  </div>
+
+  <!-- Js -->
+  <script src="script.js"></script>
+</body>
+</html>
